@@ -56,17 +56,21 @@ research/
 
 ## Install
 
+The package is not published to npm yet. To use it today, clone the repository and build it:
+
 ```bash
-npm install trauma-informed-ui
-# or
-yarn add trauma-informed-ui
+git clone https://github.com/tropicgirlie/trauma-informed-ui.git
+cd trauma-informed-ui
+npm install
+npm run build
 ```
 
-> **Note:** This library is built on [Radix UI](https://radix-ui.com) primitives for accessibility. Radix is a peer dependency.
+The build writes `dist/` (CommonJS, ES modules and type definitions) plus `dist/tokens.css`. From your own project, install the local build with `npm install ../trauma-informed-ui`.
+
+> **Note:** This library is built on [Radix UI](https://radix-ui.com) primitives for accessibility. React and these Radix packages are peer dependencies, so your project installs them:
 
 ```bash
-npm install @radix-ui/react-dialog @radix-ui/react-collapsible @radix-ui/react-progress
-npm install @radix-ui/react-radio-group
+npm install @radix-ui/react-collapsible @radix-ui/react-progress @radix-ui/react-radio-group
 ```
 
 ## Explore the website locally
